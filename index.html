@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>사람만 — 사람만 글을 쓸 수 있는 커뮤니티</title>
+  <meta name="description" content="사람만(SaramMan)은 기기 Passkey 인증과 복붙 차단, 타이핑 리듬 분석(Human Score)으로 사람이 직접 쓴 글만 올라오는 익명 커뮤니티 MVP입니다.">
+  <meta name="theme-color" content="#f5f1e8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e7a5c'/%3E%3Cpath d='M20 36c0-7 5.4-12 12-12s12 5 12 12c0 4-.8 7.6-2.2 11M25 37c0-4 3.2-7 7-7s7 3 7 7c0 4-.8 7.4-2 10.6M30.5 38c0-1.2 1-2.2 2.2-2.2s2.2 1 2.2 2.2c0 4 .8 7.4 2 10.4M23 44c1.4 2.4 3 4.5 4.6 6' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header id="topbar" class="topbar"></header>
+  <main id="main" class="main" tabindex="-1"></main>
+  <footer class="site-foot">
+    <div class="site-foot__inner">
+      <span><strong>사람만</strong> SaramMan · 사람만 글을 쓸 수 있는 커뮤니티 (MVP 데모)</span>
+      <span>모든 데이터는 이 브라우저에만 저장됩니다 · <button class="link-btn" type="button" data-nav="about">인증 구조 안내</button></span>
+    </div>
+  </footer>
+  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <div id="modalRoot" class="modal-root" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
